@@ -113,7 +113,7 @@ const server=http.createServer(async(req,res)=>{
  const requested=u.pathname==="/"?"index.html":decodeURIComponent(u.pathname).replace(/^\/+/,"");
  let file=path.resolve(publicRoot,requested);
  if(!file.startsWith(publicRoot+path.sep))return send(res,403,{error:"Accès refusé"});
- // Also support index.html placed at repository root for uploads from iPhone.
+ // Support index.html at the repository root for the iPhone upload workflow.
  if(u.pathname==="/" && !fs.existsSync(file) && fs.existsSync(rootIndex)) file=rootIndex;
  fs.readFile(file,(err,buf)=>{if(err)return send(res,404,{error:"Fichier introuvable"});send(res,200,buf,MIME[path.extname(file)]||"application/octet-stream")});
 });
