@@ -1,0 +1,93 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gold News Calendar</title>
+<style>
+:root{--bg:#0b1020;--card:#141e32;--card2:#0e1728;--line:#293854;--txt:#edf2ff;--muted:#a5b2ca;--gold:#edc56c;--green:#83d9a8;--orange:#f2bd6d;--red:#f18f91;--blue:#9fc4ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0,#20304d 0,#0b1020 43%);color:var(--txt);font:15px/1.5 system-ui,Arial,sans-serif}.wrap{max-width:1180px;margin:auto;padding:25px 18px 55px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{display:flex;gap:12px;align-items:center}.logo{background:linear-gradient(145deg,#ffe6a4,#a87827);color:#241a08;border-radius:13px;width:43px;height:43px;display:grid;place-items:center;font-weight:900}.brand h1{font-size:22px;margin:0}.muted{color:var(--muted)}.status{font-size:12px;color:var(--green);border:1px solid var(--line);border-radius:99px;padding:7px 12px}.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:14px;margin:23px 0}.card{background:linear-gradient(145deg,#17233a,#111a2c);border:1px solid var(--line);border-radius:17px;padding:18px}.eyebrow{font-size:11px;color:var(--gold);letter-spacing:1.2px;text-transform:uppercase;font-weight:800}.hero h2{font-size:27px;line-height:1.2;margin:8px 0}.gold{color:var(--gold)}.hero p{color:var(--muted);max-width:720px}.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.stat{background:#0b1425;border:1px solid var(--line);border-radius:12px;padding:12px}.stat b{display:block;font-size:23px}.stat span{font-size:11px;color:var(--muted)}.toolbar{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:15px 0}.tabs,.tools{display:flex;gap:7px;flex-wrap:wrap}button,select{background:#192640;color:var(--txt);border:1px solid var(--line);padding:9px 12px;border-radius:10px;cursor:pointer;font:inherit}.tab.active{background:#4b3b20;color:#ffe1a0;border-color:#96733a}.primary{background:var(--gold);color:#251b08;border:0;font-weight:800}.layout{display:grid;grid-template-columns:1.25fr 1fr;gap:14px}.head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}.head h3{margin:0;font-size:16px}.small{font-size:11px;color:var(--muted)}.event,.article{border-top:1px solid var(--line);padding:13px 0}.event:first-of-type,.article:first-of-type{border-top:0}.event{display:grid;grid-template-columns:58px 1fr auto;gap:11px}.time{color:var(--gold);font-weight:800;font-variant-numeric:tabular-nums}.event h4,.article h4{margin:0 0 4px;font-size:13px}.event p,.article p{margin:3px 0;color:var(--muted);font-size:12px}.tag{border:1px solid var(--line);border-radius:99px;padding:4px 8px;font-size:10px;white-space:nowrap;height:max-content}.high{color:var(--red);border-color:#754044}.med{color:var(--orange);border-color:#72562c}.low{color:var(--green);border-color:#315f4c}.explain{margin-top:7px;padding:10px;background:#0b1425;border-radius:10px;color:#c7d2e7;font-size:12px}.explain b{color:var(--gold)}.article a{color:var(--blue);font-size:11px;text-decoration:none}.article a:hover{text-decoration:underline}.empty{padding:22px;text-align:center;color:var(--muted);font-size:13px}.section{margin-top:14px}.sources{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.source{padding:12px;background:#0b1425;border:1px solid var(--line);border-radius:11px;color:var(--txt);text-decoration:none}.source b{display:block;font-size:13px}.source span{font-size:11px;color:var(--muted)}.notice{margin-top:13px;padding:12px 14px;background:#241e13;border-left:3px solid var(--gold);border-radius:8px;color:#e3d3ad;font-size:12px}.footer{text-align:center;color:var(--muted);font-size:11px;margin-top:20px}
+@media(max-width:850px){.hero,.layout{grid-template-columns:1fr}.sources{grid-template-columns:1fr}.wrap{padding:16px 12px 40px}.event{grid-template-columns:50px 1fr}.tag{grid-column:2;justify-self:start}}
+
+.probability{margin:18px 0}.prob-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}.prob-tile{background:#0e1728;border:1px solid var(--line);border-radius:13px;padding:14px}.prob-tile b{display:block;font-size:19px;margin:4px 0}.prob-tile span{font-size:12px;color:var(--muted)}.prob-status{border:1px solid #6b5730;background:#241f16;color:#f3d89b;border-radius:12px;padding:12px;margin:12px 0}.prob-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.prob-controls select{background:#0e1728;color:var(--txt);border:1px solid var(--line);border-radius:9px;padding:9px}.requirements{padding-left:20px;color:var(--muted)}.requirements li{margin:5px 0}.confidence-note{font-size:12px;color:var(--muted)}
+@media(max-width:700px){.prob-grid{grid-template-columns:1fr}}
+
+</style></head><body><main class="wrap">
+<header class="top"><div class="brand"><div class="logo">Au</div><div><h1>Gold News Calendar</h1><div class="muted" style="font-size:12px">Comprendre l'actualité qui peut influencer l'or</div></div></div><div class="status" id="status">Connexion…</div></header>
+<section class="hero"><div class="card"><div class="eyebrow">Tableau de bord XAUUSD</div><h2>Les nouvelles du monde, <span class="gold">expliquées simplement.</span></h2><p>Un agenda et une veille d'actualité pour comprendre les événements économiques et mondiaux. Les explications décrivent des effets possibles, jamais une certitude ni un ordre de trading.</p><div class="small" id="dateNow"></div></div>
+<div class="card"><div class="eyebrow">Aujourd'hui</div><div class="stats"><div class="stat"><b id="nEvents">—</b><span>Événements agenda</span></div><div class="stat"><b id="nHigh">—</b><span>Événements importants</span></div><div class="stat"><b id="nNews">—</b><span>Articles monde</span></div><div class="stat"><b id="updated">—</b><span>Dernière vérification</span></div></div></div></section>
+<div class="toolbar"><div class="tabs"><button class="tab active" data-tab="today">Aujourd'hui</button><button class="tab" data-tab="tomorrow">Demain</button><button class="tab" data-tab="week">7 jours</button></div><div class="tools"><select id="filter"><option value="all">Toutes importances</option><option value="3">Importance élevée</option><option value="2">Importance moyenne</option><option value="1">Importance faible</option></select><button id="refresh" class="primary">Actualiser</button></div></div>
+
+<section class="card probability" aria-labelledby="probTitle">
+ <div class="head"><div><div class="eyebrow">Module probabiliste</div><h3 id="probTitle">Scénarios possibles sur l'or (XAUUSD)</h3></div><span class="small" id="probModelState">Modèle non validé</span></div>
+ <div class="prob-controls">
+  <label for="horizon">Horizon d'analyse :</label>
+  <select id="horizon"><option value="15m">15 minutes</option><option value="1h" selected>1 heure</option><option value="4h">4 heures</option><option value="1d">1 jour</option></select>
+  <span class="small" id="probUpdated">Aucune estimation publiée</span>
+ </div>
+ <div class="prob-status" id="probStatus"><b>Pas encore de probabilités fiables.</b> Le tableau ne fabrique pas de pourcentages : il attend des données historiques et un modèle testé.</div>
+ <div class="prob-grid">
+  <div class="prob-tile"><span>Scénario haussier</span><b>— %</b><span>Non calculé</span></div>
+  <div class="prob-tile"><span>Scénario neutre</span><b>— %</b><span>Non calculé</span></div>
+  <div class="prob-tile"><span>Scénario baissier</span><b>— %</b><span>Non calculé</span></div>
+ </div>
+ <p class="confidence-note">Confiance : non disponible · Échantillon : 0 · Calibration : non évaluée. Les probabilités devront totaliser 100 % et être validées sur une période historique qui n'a pas servi à entraîner le modèle.</p>
+ <details><summary>Conditions nécessaires avant d'afficher des pourcentages</summary>
+  <ul class="requirements" id="probRequirements"><li>Historique XAUUSD horodaté et données d'événements vérifiées.</li><li>Définition des scénarios et des horizons de prévision.</li><li>Test chronologique indépendant et mesure de calibration.</li></ul>
+  <p class="confidence-note" id="probMethod">Aucun pourcentage n'est affiché tant que ces contrôles ne sont pas satisfaits.</p>
+ </details>
+</section>
+
+<div class="layout"><section class="card"><div class="head"><h3>Agenda économique</h3><span class="small" id="calSource">—</span></div><div id="events" class="empty">Chargement…</div></section>
+<section class="card"><div class="head"><h3>Actualités internationales</h3><span class="small" id="newsSource">GDELT</span></div><div id="news" class="empty">Chargement…</div><div class="notice">Lis plusieurs sources avant de te faire une idée. Une actualité peut être incomplète, corrigée ou sortie de son contexte.</div></section></div>
+<section class="card section"><div class="head"><h3>Publications X approuvées</h3><span class="small">Facultatif</span></div><div id="xposts" class="empty">Flux X non configuré.</div></section>
+<section class="card section"><div class="head"><h3>Sources à consulter</h3><span class="small">Liens directs</span></div><div class="sources">
+<a class="source" href="https://www.forexfactory.com/calendar" target="_blank" rel="noopener"><b>Forex Factory</b><span>Calendrier à consulter manuellement</span></a>
+<a class="source" href="https://tradingeconomics.com/calendar" target="_blank" rel="noopener"><b>Trading Economics</b><span>Calendrier et API sous abonnement</span></a>
+<a class="source" href="https://www.gdeltproject.org/" target="_blank" rel="noopener"><b>GDELT</b><span>Veille mondiale automatisée</span></a>
+<a class="source" href="https://www.federalreserve.gov/newsevents.htm" target="_blank" rel="noopener"><b>Federal Reserve</b><span>Communiqués officiels américains</span></a>
+<a class="source" href="https://www.ecb.europa.eu/press/html/index.en.html" target="_blank" rel="noopener"><b>Banque centrale européenne</b><span>Décisions et communiqués officiels</span></a>
+<a class="source" href="https://www.tradingview.com/symbols/XAUUSD/" target="_blank" rel="noopener"><b>TradingView</b><span>Graphique de l'or à ouvrir manuellement</span></a>
+</div></section>
+<div class="notice"><b>Important :</b> « haussier » ou « baissier » ne sont pas des prédictions certaines. Le prix peut réagir à l'inverse, car les attentes sont parfois déjà intégrées dans les cours. Ce site est un outil d'information et d'apprentissage, pas un conseil financier.</div>
+<div class="footer">Gold News Calendar · Données de démonstration clairement signalées · Heure affichée selon le navigateur</div>
+</main><script>
+let events=[],articles=[],posts=[],tab="today";
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const dayKey=d=>{const x=new Date(d);return `${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,"0")}-${String(x.getDate()).padStart(2,"0")}`};
+const time=d=>new Intl.DateTimeFormat("fr-FR",{hour:"2-digit",minute:"2-digit"}).format(new Date(d));
+const impact=n=>Number(n)>=3?"Élevée":Number(n)===2?"Moyenne":"Faible";
+const cls=n=>Number(n)>=3?"high":Number(n)===2?"med":"low";
+function renderEvents(){let now=new Date(),tom=new Date();tom.setDate(tom.getDate()+1);let end=new Date();end.setDate(end.getDate()+7);
+let a=events.filter(e=>tab==="today"?dayKey(e.date)===dayKey(now):tab==="tomorrow"?dayKey(e.date)===dayKey(tom):new Date(e.date)>=new Date(dayKey(now))&&new Date(e.date)<=end);
+let f=$("filter").value;if(f!=="all")a=a.filter(e=>String(e.importance)===f);a.sort((x,y)=>new Date(x.date)-new Date(y.date));
+$("events").innerHTML=a.length?a.map(e=>`<article class="event"><div class="time">${time(e.date)}</div><div><h4>${esc(e.event)}</h4><p>${esc(e.country||"—")} · ${esc(e.category||"Économie")} · ${esc(e.source||"Source")}</p><p>Attendu : ${esc(e.forecast||"—")} · Précédent : ${esc(e.previous||"—")} · Publié : ${esc(e.actual||"À venir")}</p><div class="explain"><b>Pourquoi cela peut compter pour l'or ?</b> ${esc(e.gold||"Effet à vérifier selon le dollar, les taux et le contexte.")}</div></div><span class="tag ${cls(e.importance)}">${impact(e.importance)}</span></article>`).join(""):'<div class="empty">Aucun événement pour cette période. En mode gratuit, ouvre les calendriers liés plus bas pour vérifier les annonces.</div>';}
+function renderNews(){$("news").innerHTML=articles.length?articles.map(a=>`<article class="article"><h4>${esc(a.title)}</h4><p>${esc(a.topic)} · ${esc(a.domain)} · ${esc(a.seen||"")}</p><a href="${esc(a.url)}" target="_blank" rel="noopener">Lire l'article ↗</a></article>`).join(""):'<div class="empty">Flux d’actualités indisponible pour le moment.</div>';}
+function renderX(){$("xposts").innerHTML=posts.length?posts.map(p=>`<article class="article"><h4>${esc(p.name||p.username)} ${p.verified?"✓":""}</h4><p>${esc(p.text)}</p><a href="${esc(p.url)}" target="_blank" rel="noopener">Ouvrir sur X ↗</a></article>`).join(""):'<div class="empty">Aucun post affiché. Pour activer cette partie, il faut une API X autorisée et une liste de comptes approuvés dans la configuration privée du serveur.</div>';}
+
+async function loadProbabilities(){
+ const horizon=$("horizon").value;
+ try{
+  const r=await fetch("/api/probabilities?horizon="+encodeURIComponent(horizon));
+  const p=await r.json();
+  $("probModelState").textContent=p.status==="ready"?"Modèle validé":"Modèle non validé";
+  $("probUpdated").textContent="Horizon : "+({ "15m":"15 minutes","1h":"1 heure","4h":"4 heures","1d":"1 jour"}[p.horizon]||p.horizon);
+  $("probStatus").innerHTML="<b>Probabilités non disponibles.</b> "+esc(p.message||"Données insuffisantes.");
+  $("probRequirements").innerHTML=(p.requirements||[]).map(x=>"<li>"+esc(x)+"</li>").join("");
+  $("probMethod").textContent=p.methodology||"Les pourcentages seront publiés uniquement après validation.";
+ }catch(e){
+  $("probModelState").textContent="Serveur indisponible";
+  $("probStatus").textContent="Impossible de charger l'état du module probabiliste.";
+ }
+}
+
+async function load(){try{
+const [c,n,x]=await Promise.all([fetch("/api/calendar"),fetch("/api/news"),fetch("/api/x")]);const cal=await c.json(),news=await n.json(),xx=await x.json();
+events=cal.events||[];articles=news.articles||[];posts=xx.posts||[];
+$("calSource").textContent=cal.mode==="live"?"Calendrier connecté":"Mode démo";$("newsSource").textContent=news.source||"Non connecté";
+$("status").textContent=(cal.mode==="live"?"Calendrier connecté":"Démo calendrier")+" · "+(news.mode==="live"?"Actualités connectées":"Actualités indisponibles");
+$("nEvents").textContent=events.length;$("nHigh").textContent=events.filter(e=>Number(e.importance)>=3).length;$("nNews").textContent=articles.length;$("updated").textContent=new Date().toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"});
+renderEvents();renderNews();renderX();
+}catch(e){$("status").textContent="Serveur non démarré";$("events").textContent="Lance le serveur avec node server.js puis recharge la page.";$("news").textContent="En attente du serveur."}
+}
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));b.classList.add("active");tab=b.dataset.tab;renderEvents()});
+$("filter").onchange=renderEvents;$("refresh").onclick=load;$("horizon").onchange=loadProbabilities;
+$("dateNow").textContent=new Intl.DateTimeFormat("fr-FR",{dateStyle:"full"}).format(new Date());
+load();loadProbabilities();setInterval(load,120000);
+</script></body></html>
